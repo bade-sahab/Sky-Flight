@@ -1,0 +1,94 @@
+body{
+font-family: Arial;
+margin:0;
+background:#f2f2f2;
+}
+
+/* Header */
+
+header{
+background:#007BFF;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* Hero */
+
+.hero{
+text-align:center;
+padding: 60px;
+background:#e6f0ff;
+}
+
+/* Titles */
+
+.title{
+text-align:center;
+margin-top:20px;
+}
+
+/* Cards */
+
+.cards{
+text-align:center;
+}
+
+.card{
+display:inline-block;
+background:white;
+padding:20px;
+margin:15px;
+border-radius:8px;
+box-shadow:0 0 5px rgba(0,0,0,0.2);
+}
+
+/* Forms */
+
+.form-box{
+background:white;
+width:350px;
+margin:40px auto;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+form{
+display:flex;
+flex-direction:column;
+}
+
+input, textarea{
+margin:8px 0;
+padding:8px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+margin-top:10px;
+padding:10px;
+background:#007BFF;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+/* Footer */
+
+footer{
+background:#333;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:40px;
+}
